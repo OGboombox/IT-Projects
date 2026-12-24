@@ -1,1 +1,6 @@
+1. Configure PCs and routers according to the diagram. Configure hostnames and IP addresses.
+
+2. Configure statis routes for PC1 to be able to ping PC2.
+
+3. Verify connectivity by pinging from PC1 to PC2
 
